@@ -1,4 +1,4 @@
-# ESP IR Remote — Wi-Fi controller for LED garlands
+# ESP8266 IR Remote — Wi-Fi controller for LED garlands
 
 ESP8266 · PlatformIO · Arduino · LittleFS · NEC IR
 
@@ -43,8 +43,8 @@ The receiver and transmitter were tested separately; the current firmware needs 
 2. Clone the repository and open its root folder in VS Code:
 
    ```sh
-   git clone https://github.com/Sergik666/esp-ir-remote.git
-   cd esp-ir-remote
+   git clone https://github.com/Sergik666/esp8266-ir-remote.git
+   cd esp8266-ir-remote
    ```
 
 3. Copy `include/wifi_config.example.h` to `include/wifi_config.h` and enter your 2.4 GHz Wi-Fi credentials:
