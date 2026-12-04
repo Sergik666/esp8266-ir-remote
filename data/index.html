@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ESP IR Remote</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="remote">
+        <h1>ESP IR Remote</h1>
+        <p id="status">Connecting...</p>
+
+        <div class="power">
+            <button class="on" data-command="on">ON</button>
+            <button class="off" data-command="off">OFF</button>
+        </div>
+
+        <button class="timer" data-command="timer">TIMER</button>
+
+        <h2>Modes</h2>
+        <div class="modes">
+            <button data-command="mode1">1</button>
+            <button data-command="mode2">2</button>
+            <button data-command="mode3">3</button>
+            <button data-command="mode4">4</button>
+            <button data-command="mode5">5</button>
+            <button data-command="mode6">6</button>
+            <button data-command="mode7">7</button>
+            <button data-command="mode8">8</button>
+        </div>
+
+        <h2>Brightness</h2>
+        <div class="brightness">
+            <button data-command="brightness_down">−</button>
+            <button data-command="brightness_up">+</button>
+        </div>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+</html>
